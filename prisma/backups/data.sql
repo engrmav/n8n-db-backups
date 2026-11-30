@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict D3k1sAhjC1huG6hzwupb9zACzmMBY350WNZcTUhSYVgdgsFm3zflxC80gD1LwVE
+-- \restrict wr0ZqKajskqv1I40koHTcqPqj9JtjygJj5IYAsy2IA9pUvCWbXZHHJxfMexRUY7
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -1266,6 +1266,6 @@ SELECT pg_catalog.setval('"public"."migrations_id_seq"', 101, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict D3k1sAhjC1huG6hzwupb9zACzmMBY350WNZcTUhSYVgdgsFm3zflxC80gD1LwVE
+-- \unrestrict wr0ZqKajskqv1I40koHTcqPqj9JtjygJj5IYAsy2IA9pUvCWbXZHHJxfMexRUY7
 
 RESET ALL;
